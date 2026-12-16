@@ -4,7 +4,19 @@
 
 ipinfo lists known ip addresses for your computer.
 
-## Installation
+## Moving to CoreCli
+
+The [CoreCli package](https://github.com/capjan/CoreCli) also provides the `ipinfo` command. With .NET 10 installed, check `dotnet tool list --global` first. If it lists `cap.ipinfo`, switch packages with:
+
+```sh
+dotnet tool uninstall --global cap.ipinfo
+dotnet tool install --global CoreCli.IpInfo
+ipinfo --local --ipv6
+```
+
+The last command skips the public IP lookup.
+
+## Installation of the original package
 
 ipinfo is a command line tool that can be installed as [.NET tool](https://docs.microsoft.com/en-us/dotnet/core/tools/global-tools)
 ```bash
@@ -17,7 +29,7 @@ dotnet tool install --global cap.ipinfo
 2. I always want to see my public IP address that I am using on the internet.
 3. I want to see only IPv4 addresses, but if I need the IPv6 addresses, I just want to be able to display them optionally.
 
-## Usage Exampe:
+## Usage example
 
 ```
 C:\>ipinfo
